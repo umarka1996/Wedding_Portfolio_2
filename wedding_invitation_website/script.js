@@ -2,9 +2,9 @@
 const wedding = {
   dateTime: "2027-03-21T11:30:00+05:30",
   dateLabel: "Sunday, 21 March 2027",
-  timeLabel: "Nikah: 11:30 AM – 12:30 PM",
+  timeLabel: "11:30 AM – 12:30 PM",
   venueName: "RK Convention Centre, Trivandrum",
-  venueAddress: "RK Convention Centre, Trivandrum, Kerala, India",
+  venueAddress: "R K Convention Centre, Sports School Road, near G V Raja Sports School, Mailom, Aruvikkara, Trivandrum, Kerala 695013",
   mapsUrl: "https://maps.app.goo.gl/DsubPMYyL3UiSdzK9",
   events: [{
     time: "11:30 AM – 12:30 PM",

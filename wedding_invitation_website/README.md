@@ -16,7 +16,7 @@ Responsive one-page wedding microsite using HTML, CSS and JavaScript.
 - `script.js` — countdown, event schedule, Google Maps and Google Calendar
 
 ## Still to add
-A separate reception time, full postal venue address, and personal gallery photographs have not been provided. They have not been invented. Replace the sample gallery images in `index.html` with your own photos before publishing.
+A separate reception time and personal gallery photographs. The gallery is hidden: replace the sample images and introductory text in `index.html`, then remove `hidden` from the gallery section and its menu link.
 
 ## Preview
 Keep all files together and open `index.html` in a browser. For local server preview, run `python -m http.server 8000` in this folder and open `http://localhost:8000`.
